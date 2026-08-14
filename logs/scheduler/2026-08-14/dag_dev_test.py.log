@@ -1,0 +1,154 @@
+[2026-08-14T03:47:31.975+0000] {processor.py:186} INFO - Started process (PID=1301) to work on /opt/airflow/dags/dag_dev_test.py
+[2026-08-14T03:47:31.976+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/dag_dev_test.py for tasks to queue
+[2026-08-14T03:47:31.977+0000] {logging_mixin.py:190} INFO - [2026-08-14T03:47:31.977+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/dag_dev_test.py
+[2026-08-14T03:47:32.402+0000] {processor.py:925} INFO - DAG(s) 'vinkos_visitas_etl_dev_test' retrieved from /opt/airflow/dags/dag_dev_test.py
+[2026-08-14T03:47:32.440+0000] {logging_mixin.py:190} INFO - [2026-08-14T03:47:32.439+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-08-14T03:47:32.463+0000] {logging_mixin.py:190} INFO - [2026-08-14T03:47:32.463+0000] {dag.py:4180} INFO - Setting next_dagrun for vinkos_visitas_etl_dev_test to 2026-08-14 02:00:00+00:00, run_after=2026-08-15 02:00:00+00:00
+[2026-08-14T03:47:32.477+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/dag_dev_test.py took 0.510 seconds
+[2026-08-14T03:48:03.240+0000] {processor.py:186} INFO - Started process (PID=1319) to work on /opt/airflow/dags/dag_dev_test.py
+[2026-08-14T03:48:03.241+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/dag_dev_test.py for tasks to queue
+[2026-08-14T03:48:03.243+0000] {logging_mixin.py:190} INFO - [2026-08-14T03:48:03.242+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/dag_dev_test.py
+[2026-08-14T03:48:03.731+0000] {processor.py:925} INFO - DAG(s) 'vinkos_visitas_etl_dev_test' retrieved from /opt/airflow/dags/dag_dev_test.py
+[2026-08-14T03:48:03.767+0000] {logging_mixin.py:190} INFO - [2026-08-14T03:48:03.767+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-08-14T03:48:03.792+0000] {logging_mixin.py:190} INFO - [2026-08-14T03:48:03.792+0000] {dag.py:4180} INFO - Setting next_dagrun for vinkos_visitas_etl_dev_test to 2026-08-14 02:00:00+00:00, run_after=2026-08-15 02:00:00+00:00
+[2026-08-14T03:48:03.812+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/dag_dev_test.py took 0.580 seconds
+[2026-08-14T03:48:34.476+0000] {processor.py:186} INFO - Started process (PID=1337) to work on /opt/airflow/dags/dag_dev_test.py
+[2026-08-14T03:48:34.477+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/dag_dev_test.py for tasks to queue
+[2026-08-14T03:48:34.479+0000] {logging_mixin.py:190} INFO - [2026-08-14T03:48:34.478+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/dag_dev_test.py
+[2026-08-14T03:48:34.870+0000] {processor.py:925} INFO - DAG(s) 'vinkos_visitas_etl_dev_test' retrieved from /opt/airflow/dags/dag_dev_test.py
+[2026-08-14T03:48:34.899+0000] {logging_mixin.py:190} INFO - [2026-08-14T03:48:34.899+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-08-14T03:48:34.920+0000] {logging_mixin.py:190} INFO - [2026-08-14T03:48:34.920+0000] {dag.py:4180} INFO - Setting next_dagrun for vinkos_visitas_etl_dev_test to 2026-08-14 02:00:00+00:00, run_after=2026-08-15 02:00:00+00:00
+[2026-08-14T03:48:34.935+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/dag_dev_test.py took 0.466 seconds
+[2026-08-14T03:49:05.726+0000] {processor.py:186} INFO - Started process (PID=1355) to work on /opt/airflow/dags/dag_dev_test.py
+[2026-08-14T03:49:05.727+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/dag_dev_test.py for tasks to queue
+[2026-08-14T03:49:05.729+0000] {logging_mixin.py:190} INFO - [2026-08-14T03:49:05.728+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/dag_dev_test.py
+[2026-08-14T03:49:06.159+0000] {processor.py:925} INFO - DAG(s) 'vinkos_visitas_etl_dev_test' retrieved from /opt/airflow/dags/dag_dev_test.py
+[2026-08-14T03:49:06.189+0000] {logging_mixin.py:190} INFO - [2026-08-14T03:49:06.188+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-08-14T03:49:06.212+0000] {logging_mixin.py:190} INFO - [2026-08-14T03:49:06.212+0000] {dag.py:4180} INFO - Setting next_dagrun for vinkos_visitas_etl_dev_test to 2026-08-14 02:00:00+00:00, run_after=2026-08-15 02:00:00+00:00
+[2026-08-14T03:49:06.229+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/dag_dev_test.py took 0.511 seconds
+[2026-08-14T03:49:36.975+0000] {processor.py:186} INFO - Started process (PID=1373) to work on /opt/airflow/dags/dag_dev_test.py
+[2026-08-14T03:49:36.977+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/dag_dev_test.py for tasks to queue
+[2026-08-14T03:49:36.978+0000] {logging_mixin.py:190} INFO - [2026-08-14T03:49:36.978+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/dag_dev_test.py
+[2026-08-14T03:49:37.401+0000] {processor.py:925} INFO - DAG(s) 'vinkos_visitas_etl_dev_test' retrieved from /opt/airflow/dags/dag_dev_test.py
+[2026-08-14T03:49:37.432+0000] {logging_mixin.py:190} INFO - [2026-08-14T03:49:37.432+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-08-14T03:49:37.460+0000] {logging_mixin.py:190} INFO - [2026-08-14T03:49:37.460+0000] {dag.py:4180} INFO - Setting next_dagrun for vinkos_visitas_etl_dev_test to 2026-08-14 02:00:00+00:00, run_after=2026-08-15 02:00:00+00:00
+[2026-08-14T03:49:37.477+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/dag_dev_test.py took 0.510 seconds
+[2026-08-14T03:50:08.236+0000] {processor.py:186} INFO - Started process (PID=1391) to work on /opt/airflow/dags/dag_dev_test.py
+[2026-08-14T03:50:08.237+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/dag_dev_test.py for tasks to queue
+[2026-08-14T03:50:08.238+0000] {logging_mixin.py:190} INFO - [2026-08-14T03:50:08.238+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/dag_dev_test.py
+[2026-08-14T03:50:08.656+0000] {processor.py:925} INFO - DAG(s) 'vinkos_visitas_etl_dev_test' retrieved from /opt/airflow/dags/dag_dev_test.py
+[2026-08-14T03:50:08.687+0000] {logging_mixin.py:190} INFO - [2026-08-14T03:50:08.686+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-08-14T03:50:08.711+0000] {logging_mixin.py:190} INFO - [2026-08-14T03:50:08.711+0000] {dag.py:4180} INFO - Setting next_dagrun for vinkos_visitas_etl_dev_test to 2026-08-14 02:00:00+00:00, run_after=2026-08-15 02:00:00+00:00
+[2026-08-14T03:50:08.727+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/dag_dev_test.py took 0.499 seconds
+[2026-08-14T03:50:39.478+0000] {processor.py:186} INFO - Started process (PID=1409) to work on /opt/airflow/dags/dag_dev_test.py
+[2026-08-14T03:50:39.479+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/dag_dev_test.py for tasks to queue
+[2026-08-14T03:50:39.480+0000] {logging_mixin.py:190} INFO - [2026-08-14T03:50:39.480+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/dag_dev_test.py
+[2026-08-14T03:50:39.887+0000] {processor.py:925} INFO - DAG(s) 'vinkos_visitas_etl_dev_test' retrieved from /opt/airflow/dags/dag_dev_test.py
+[2026-08-14T03:50:39.921+0000] {logging_mixin.py:190} INFO - [2026-08-14T03:50:39.920+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-08-14T03:50:39.944+0000] {logging_mixin.py:190} INFO - [2026-08-14T03:50:39.943+0000] {dag.py:4180} INFO - Setting next_dagrun for vinkos_visitas_etl_dev_test to 2026-08-14 02:00:00+00:00, run_after=2026-08-15 02:00:00+00:00
+[2026-08-14T03:50:39.960+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/dag_dev_test.py took 0.489 seconds
+[2026-08-14T03:51:10.748+0000] {processor.py:186} INFO - Started process (PID=1427) to work on /opt/airflow/dags/dag_dev_test.py
+[2026-08-14T03:51:10.749+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/dag_dev_test.py for tasks to queue
+[2026-08-14T03:51:10.751+0000] {logging_mixin.py:190} INFO - [2026-08-14T03:51:10.750+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/dag_dev_test.py
+[2026-08-14T03:51:11.203+0000] {processor.py:925} INFO - DAG(s) 'vinkos_visitas_etl_dev_test' retrieved from /opt/airflow/dags/dag_dev_test.py
+[2026-08-14T03:51:11.238+0000] {logging_mixin.py:190} INFO - [2026-08-14T03:51:11.237+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-08-14T03:51:11.264+0000] {logging_mixin.py:190} INFO - [2026-08-14T03:51:11.264+0000] {dag.py:4180} INFO - Setting next_dagrun for vinkos_visitas_etl_dev_test to 2026-08-14 02:00:00+00:00, run_after=2026-08-15 02:00:00+00:00
+[2026-08-14T03:51:11.279+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/dag_dev_test.py took 0.541 seconds
+[2026-08-14T03:51:41.985+0000] {processor.py:186} INFO - Started process (PID=1445) to work on /opt/airflow/dags/dag_dev_test.py
+[2026-08-14T03:51:41.986+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/dag_dev_test.py for tasks to queue
+[2026-08-14T03:51:41.987+0000] {logging_mixin.py:190} INFO - [2026-08-14T03:51:41.987+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/dag_dev_test.py
+[2026-08-14T03:51:42.405+0000] {processor.py:925} INFO - DAG(s) 'vinkos_visitas_etl_dev_test' retrieved from /opt/airflow/dags/dag_dev_test.py
+[2026-08-14T03:51:42.435+0000] {logging_mixin.py:190} INFO - [2026-08-14T03:51:42.434+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-08-14T03:51:42.458+0000] {logging_mixin.py:190} INFO - [2026-08-14T03:51:42.458+0000] {dag.py:4180} INFO - Setting next_dagrun for vinkos_visitas_etl_dev_test to 2026-08-14 02:00:00+00:00, run_after=2026-08-15 02:00:00+00:00
+[2026-08-14T03:51:42.472+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/dag_dev_test.py took 0.494 seconds
+[2026-08-14T03:52:13.250+0000] {processor.py:186} INFO - Started process (PID=1463) to work on /opt/airflow/dags/dag_dev_test.py
+[2026-08-14T03:52:13.252+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/dag_dev_test.py for tasks to queue
+[2026-08-14T03:52:13.254+0000] {logging_mixin.py:190} INFO - [2026-08-14T03:52:13.253+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/dag_dev_test.py
+[2026-08-14T03:52:13.690+0000] {processor.py:925} INFO - DAG(s) 'vinkos_visitas_etl_dev_test' retrieved from /opt/airflow/dags/dag_dev_test.py
+[2026-08-14T03:52:13.726+0000] {logging_mixin.py:190} INFO - [2026-08-14T03:52:13.726+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-08-14T03:52:13.752+0000] {logging_mixin.py:190} INFO - [2026-08-14T03:52:13.751+0000] {dag.py:4180} INFO - Setting next_dagrun for vinkos_visitas_etl_dev_test to 2026-08-14 02:00:00+00:00, run_after=2026-08-15 02:00:00+00:00
+[2026-08-14T03:52:13.770+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/dag_dev_test.py took 0.527 seconds
+[2026-08-14T03:52:44.522+0000] {processor.py:186} INFO - Started process (PID=1481) to work on /opt/airflow/dags/dag_dev_test.py
+[2026-08-14T03:52:44.524+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/dag_dev_test.py for tasks to queue
+[2026-08-14T03:52:44.525+0000] {logging_mixin.py:190} INFO - [2026-08-14T03:52:44.524+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/dag_dev_test.py
+[2026-08-14T03:52:44.929+0000] {processor.py:925} INFO - DAG(s) 'vinkos_visitas_etl_dev_test' retrieved from /opt/airflow/dags/dag_dev_test.py
+[2026-08-14T03:52:44.957+0000] {logging_mixin.py:190} INFO - [2026-08-14T03:52:44.956+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-08-14T03:52:44.978+0000] {logging_mixin.py:190} INFO - [2026-08-14T03:52:44.978+0000] {dag.py:4180} INFO - Setting next_dagrun for vinkos_visitas_etl_dev_test to 2026-08-14 02:00:00+00:00, run_after=2026-08-15 02:00:00+00:00
+[2026-08-14T03:52:44.991+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/dag_dev_test.py took 0.475 seconds
+[2026-08-14T03:53:15.789+0000] {processor.py:186} INFO - Started process (PID=1499) to work on /opt/airflow/dags/dag_dev_test.py
+[2026-08-14T03:53:15.790+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/dag_dev_test.py for tasks to queue
+[2026-08-14T03:53:15.791+0000] {logging_mixin.py:190} INFO - [2026-08-14T03:53:15.791+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/dag_dev_test.py
+[2026-08-14T03:53:16.209+0000] {processor.py:925} INFO - DAG(s) 'vinkos_visitas_etl_dev_test' retrieved from /opt/airflow/dags/dag_dev_test.py
+[2026-08-14T03:53:16.241+0000] {logging_mixin.py:190} INFO - [2026-08-14T03:53:16.241+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-08-14T03:53:16.263+0000] {logging_mixin.py:190} INFO - [2026-08-14T03:53:16.263+0000] {dag.py:4180} INFO - Setting next_dagrun for vinkos_visitas_etl_dev_test to 2026-08-14 02:00:00+00:00, run_after=2026-08-15 02:00:00+00:00
+[2026-08-14T03:53:16.279+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/dag_dev_test.py took 0.498 seconds
+[2026-08-14T03:53:47.070+0000] {processor.py:186} INFO - Started process (PID=1516) to work on /opt/airflow/dags/dag_dev_test.py
+[2026-08-14T03:53:47.072+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/dag_dev_test.py for tasks to queue
+[2026-08-14T03:53:47.073+0000] {logging_mixin.py:190} INFO - [2026-08-14T03:53:47.073+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/dag_dev_test.py
+[2026-08-14T03:53:47.491+0000] {processor.py:925} INFO - DAG(s) 'vinkos_visitas_etl_dev_test' retrieved from /opt/airflow/dags/dag_dev_test.py
+[2026-08-14T03:53:47.527+0000] {logging_mixin.py:190} INFO - [2026-08-14T03:53:47.527+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-08-14T03:53:47.552+0000] {logging_mixin.py:190} INFO - [2026-08-14T03:53:47.552+0000] {dag.py:4180} INFO - Setting next_dagrun for vinkos_visitas_etl_dev_test to 2026-08-14 02:00:00+00:00, run_after=2026-08-15 02:00:00+00:00
+[2026-08-14T03:53:47.566+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/dag_dev_test.py took 0.503 seconds
+[2026-08-14T03:54:18.336+0000] {processor.py:186} INFO - Started process (PID=1534) to work on /opt/airflow/dags/dag_dev_test.py
+[2026-08-14T03:54:18.337+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/dag_dev_test.py for tasks to queue
+[2026-08-14T03:54:18.338+0000] {logging_mixin.py:190} INFO - [2026-08-14T03:54:18.338+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/dag_dev_test.py
+[2026-08-14T03:54:18.753+0000] {processor.py:925} INFO - DAG(s) 'vinkos_visitas_etl_dev_test' retrieved from /opt/airflow/dags/dag_dev_test.py
+[2026-08-14T03:54:18.784+0000] {logging_mixin.py:190} INFO - [2026-08-14T03:54:18.784+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-08-14T03:54:18.818+0000] {logging_mixin.py:190} INFO - [2026-08-14T03:54:18.818+0000] {dag.py:4180} INFO - Setting next_dagrun for vinkos_visitas_etl_dev_test to 2026-08-14 02:00:00+00:00, run_after=2026-08-15 02:00:00+00:00
+[2026-08-14T03:54:18.831+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/dag_dev_test.py took 0.502 seconds
+[2026-08-14T03:54:49.657+0000] {processor.py:186} INFO - Started process (PID=1545) to work on /opt/airflow/dags/dag_dev_test.py
+[2026-08-14T03:54:49.659+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/dag_dev_test.py for tasks to queue
+[2026-08-14T03:54:49.660+0000] {logging_mixin.py:190} INFO - [2026-08-14T03:54:49.659+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/dag_dev_test.py
+[2026-08-14T03:54:50.095+0000] {processor.py:925} INFO - DAG(s) 'vinkos_visitas_etl_dev_test' retrieved from /opt/airflow/dags/dag_dev_test.py
+[2026-08-14T03:54:50.136+0000] {logging_mixin.py:190} INFO - [2026-08-14T03:54:50.135+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-08-14T03:54:50.159+0000] {logging_mixin.py:190} INFO - [2026-08-14T03:54:50.159+0000] {dag.py:4180} INFO - Setting next_dagrun for vinkos_visitas_etl_dev_test to 2026-08-14 02:00:00+00:00, run_after=2026-08-15 02:00:00+00:00
+[2026-08-14T03:54:50.175+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/dag_dev_test.py took 0.525 seconds
+[2026-08-14T03:55:20.967+0000] {processor.py:186} INFO - Started process (PID=1563) to work on /opt/airflow/dags/dag_dev_test.py
+[2026-08-14T03:55:20.968+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/dag_dev_test.py for tasks to queue
+[2026-08-14T03:55:20.969+0000] {logging_mixin.py:190} INFO - [2026-08-14T03:55:20.969+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/dag_dev_test.py
+[2026-08-14T03:55:21.373+0000] {processor.py:925} INFO - DAG(s) 'vinkos_visitas_etl_dev_test' retrieved from /opt/airflow/dags/dag_dev_test.py
+[2026-08-14T03:55:21.407+0000] {logging_mixin.py:190} INFO - [2026-08-14T03:55:21.406+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-08-14T03:55:21.427+0000] {logging_mixin.py:190} INFO - [2026-08-14T03:55:21.427+0000] {dag.py:4180} INFO - Setting next_dagrun for vinkos_visitas_etl_dev_test to 2026-08-14 02:00:00+00:00, run_after=2026-08-15 02:00:00+00:00
+[2026-08-14T03:55:21.439+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/dag_dev_test.py took 0.480 seconds
+[2026-08-14T03:55:52.326+0000] {processor.py:186} INFO - Started process (PID=1581) to work on /opt/airflow/dags/dag_dev_test.py
+[2026-08-14T03:55:52.328+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/dag_dev_test.py for tasks to queue
+[2026-08-14T03:55:52.329+0000] {logging_mixin.py:190} INFO - [2026-08-14T03:55:52.328+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/dag_dev_test.py
+[2026-08-14T03:55:52.727+0000] {processor.py:925} INFO - DAG(s) 'vinkos_visitas_etl_dev_test' retrieved from /opt/airflow/dags/dag_dev_test.py
+[2026-08-14T03:55:52.758+0000] {logging_mixin.py:190} INFO - [2026-08-14T03:55:52.758+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-08-14T03:55:52.783+0000] {logging_mixin.py:190} INFO - [2026-08-14T03:55:52.782+0000] {dag.py:4180} INFO - Setting next_dagrun for vinkos_visitas_etl_dev_test to 2026-08-14 02:00:00+00:00, run_after=2026-08-15 02:00:00+00:00
+[2026-08-14T03:55:52.798+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/dag_dev_test.py took 0.480 seconds
+[2026-08-14T03:56:23.587+0000] {processor.py:186} INFO - Started process (PID=1599) to work on /opt/airflow/dags/dag_dev_test.py
+[2026-08-14T03:56:23.588+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/dag_dev_test.py for tasks to queue
+[2026-08-14T03:56:23.590+0000] {logging_mixin.py:190} INFO - [2026-08-14T03:56:23.589+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/dag_dev_test.py
+[2026-08-14T03:56:23.989+0000] {processor.py:925} INFO - DAG(s) 'vinkos_visitas_etl_dev_test' retrieved from /opt/airflow/dags/dag_dev_test.py
+[2026-08-14T03:56:24.022+0000] {logging_mixin.py:190} INFO - [2026-08-14T03:56:24.021+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-08-14T03:56:24.045+0000] {logging_mixin.py:190} INFO - [2026-08-14T03:56:24.045+0000] {dag.py:4180} INFO - Setting next_dagrun for vinkos_visitas_etl_dev_test to 2026-08-14 02:00:00+00:00, run_after=2026-08-15 02:00:00+00:00
+[2026-08-14T03:56:24.060+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/dag_dev_test.py took 0.481 seconds
+[2026-08-14T03:56:54.879+0000] {processor.py:186} INFO - Started process (PID=1617) to work on /opt/airflow/dags/dag_dev_test.py
+[2026-08-14T03:56:54.880+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/dag_dev_test.py for tasks to queue
+[2026-08-14T03:56:54.881+0000] {logging_mixin.py:190} INFO - [2026-08-14T03:56:54.881+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/dag_dev_test.py
+[2026-08-14T03:56:55.318+0000] {processor.py:925} INFO - DAG(s) 'vinkos_visitas_etl_dev_test' retrieved from /opt/airflow/dags/dag_dev_test.py
+[2026-08-14T03:56:55.349+0000] {logging_mixin.py:190} INFO - [2026-08-14T03:56:55.349+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-08-14T03:56:55.373+0000] {logging_mixin.py:190} INFO - [2026-08-14T03:56:55.373+0000] {dag.py:4180} INFO - Setting next_dagrun for vinkos_visitas_etl_dev_test to 2026-08-14 02:00:00+00:00, run_after=2026-08-15 02:00:00+00:00
+[2026-08-14T03:56:55.388+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/dag_dev_test.py took 0.517 seconds
+[2026-08-14T03:57:26.125+0000] {processor.py:186} INFO - Started process (PID=1635) to work on /opt/airflow/dags/dag_dev_test.py
+[2026-08-14T03:57:26.126+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/dag_dev_test.py for tasks to queue
+[2026-08-14T03:57:26.127+0000] {logging_mixin.py:190} INFO - [2026-08-14T03:57:26.127+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/dag_dev_test.py
+[2026-08-14T03:57:26.550+0000] {processor.py:925} INFO - DAG(s) 'vinkos_visitas_etl_dev_test' retrieved from /opt/airflow/dags/dag_dev_test.py
+[2026-08-14T03:57:26.582+0000] {logging_mixin.py:190} INFO - [2026-08-14T03:57:26.581+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-08-14T03:57:26.602+0000] {logging_mixin.py:190} INFO - [2026-08-14T03:57:26.602+0000] {dag.py:4180} INFO - Setting next_dagrun for vinkos_visitas_etl_dev_test to 2026-08-14 02:00:00+00:00, run_after=2026-08-15 02:00:00+00:00
+[2026-08-14T03:57:26.616+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/dag_dev_test.py took 0.499 seconds
+[2026-08-14T03:57:57.360+0000] {processor.py:186} INFO - Started process (PID=1653) to work on /opt/airflow/dags/dag_dev_test.py
+[2026-08-14T03:57:57.361+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/dag_dev_test.py for tasks to queue
+[2026-08-14T03:57:57.362+0000] {logging_mixin.py:190} INFO - [2026-08-14T03:57:57.362+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/dag_dev_test.py
+[2026-08-14T03:57:57.786+0000] {processor.py:925} INFO - DAG(s) 'vinkos_visitas_etl_dev_test' retrieved from /opt/airflow/dags/dag_dev_test.py
+[2026-08-14T03:57:57.819+0000] {logging_mixin.py:190} INFO - [2026-08-14T03:57:57.819+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-08-14T03:57:57.839+0000] {logging_mixin.py:190} INFO - [2026-08-14T03:57:57.838+0000] {dag.py:4180} INFO - Setting next_dagrun for vinkos_visitas_etl_dev_test to 2026-08-14 02:00:00+00:00, run_after=2026-08-15 02:00:00+00:00
+[2026-08-14T03:57:57.851+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/dag_dev_test.py took 0.500 seconds
+[2026-08-14T03:58:28.645+0000] {processor.py:186} INFO - Started process (PID=1670) to work on /opt/airflow/dags/dag_dev_test.py
+[2026-08-14T03:58:28.646+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/dag_dev_test.py for tasks to queue
+[2026-08-14T03:58:28.648+0000] {logging_mixin.py:190} INFO - [2026-08-14T03:58:28.647+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/dag_dev_test.py
+[2026-08-14T03:58:29.079+0000] {processor.py:925} INFO - DAG(s) 'vinkos_visitas_etl_dev_test' retrieved from /opt/airflow/dags/dag_dev_test.py
+[2026-08-14T03:58:29.114+0000] {logging_mixin.py:190} INFO - [2026-08-14T03:58:29.114+0000] {dag.py:3239} INFO - Sync 1 DAGs
+[2026-08-14T03:58:29.135+0000] {logging_mixin.py:190} INFO - [2026-08-14T03:58:29.135+0000] {dag.py:4180} INFO - Setting next_dagrun for vinkos_visitas_etl_dev_test to 2026-08-14 02:00:00+00:00, run_after=2026-08-15 02:00:00+00:00
+[2026-08-14T03:58:29.150+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/dag_dev_test.py took 0.513 seconds

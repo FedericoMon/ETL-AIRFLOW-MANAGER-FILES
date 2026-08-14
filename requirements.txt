@@ -1,0 +1,5 @@
+pyspark==3.5.4
+paramiko
+mysql-connector-python
+python-dotenv
+pytest
